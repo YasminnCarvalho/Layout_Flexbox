@@ -1,0 +1,47 @@
+body{
+    margin:0;
+    font-family: 'Poppins' , sans-serif;
+    text-align: center;
+}
+
+h1{
+    margin: 20px;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+}
+
+.red{
+    background:red;
+}
+
+.blue{
+    background:blue;
+}
+
+.green{
+    background:green;
+}
+
+.orange{
+    background:orange;
+}
+
+.purple{
+    background:purple;
+}
+
+.yellow{
+    background:yellow;
+}
